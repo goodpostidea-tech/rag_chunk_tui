@@ -103,6 +103,12 @@ cd ../rag_chunk_strategy && uv run uvicorn chunk_api:app --port 8765
 
 ![系统配置 — 大语言模型](docs/setting.png)
 
+### 外部监控
+
+支持LangSmith / Langfuse；进行监控。
+
+![外部监控 — LangSmith](docs/langchain_smith.png)
+
 ---
 
 ## 技术栈
@@ -112,14 +118,6 @@ cd ../rag_chunk_strategy && uv run uvicorn chunk_api:app --port 8765
 - 实验 API：`src/api/experimentApi.ts`
 - 导航定义：`src/config/navigation.ts`
 - 提供商列表：`src/types/llm_providers_models.json`
-
-## Git：应提交 vs 忽略
-
-| 建议提交 | 不要提交 |
-|----------|----------|
-| `src/`、`docs/*.png`、`LICENSE`、`package.json`、`package-lock.json`、`.env.example` | `node_modules/`、`dist/` |
-| 配置文件（`vite.config.ts` 等） | `.env`、`.env.local`（含密钥时） |
-| | `*.tsbuildinfo`、`.vite/` |
 
 ## 许可证
 
