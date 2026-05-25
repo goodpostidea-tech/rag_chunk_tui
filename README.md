@@ -1,6 +1,6 @@
 # RAG Chunk TUI
 
-RAG 实验台 Web 前端（Vue 3 + Vite + Tailwind），对接 [rag_chunk_strategy](../rag_chunk_strategy/README.md) 的 **`chunk_api:8765`**。
+RAG 实验台 Web 前端（Vue 3 + Vite + Tailwind），对接 [rag_chunk_strategy](https://github.com/goodpostidea-tech/rag_chunk_strategy) 的 **`chunk_api:8765`**。
 
 ## 仓库关系
 
@@ -67,13 +67,6 @@ uv run uvicorn chunk_api:app --port 8765
 
 提供商列表：`src/types/llm_providers_models.json`。
 
-## Git：应提交 vs 忽略
-
-| 建议提交 | 不要提交 |
-|----------|----------|
-| `src/`、`package.json`、`package-lock.json`、`.env.example` | `node_modules/`、`dist/` |
-| 配置文件（`vite.config.ts`、`tailwind.config.ts` 等） | `.env`、`.env.local`（若含私有配置） |
-| | `*.tsbuildinfo`、`.vite/`、`.claude/` |
 
 ## 技术栈
 
